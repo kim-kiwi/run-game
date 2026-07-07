@@ -1,5 +1,6 @@
 ## 설치
 
+![설치설명](docs/1.png)
 
 ## 실행
 ```sh
@@ -10,7 +11,6 @@ $ python3 -m pip install pygame-ce
 $ py -m pip install pygame-ce
 ```
 
-## Run
 ```sh
 $ python main.py
 # 또는
